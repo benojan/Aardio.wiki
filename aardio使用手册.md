@@ -91,8 +91,8 @@ table中不符合变量命名规则的键必须通过[]操作符访问
 ***
 
 `bytes = { string.unpack(str) }`，多个返回值转数组
-console.varDump(table) //打印table
-table.tostring() //table转string
+console.varDump(tab) //打印table
+io.print(table.tostring(tab) ) //table转string
 
 ## 1.3. 变量、局部变量、常量
 `value = '123'`，当前名字空间下的变量，无var声明
